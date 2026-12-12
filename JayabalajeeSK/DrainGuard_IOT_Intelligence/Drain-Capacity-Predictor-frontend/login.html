@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DrainGuard | Portal Access</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body class="login-page">
+  <main class="login-screen">
+    <header class="brand-header">
+      <div class="brand-mark">DG</div>
+      <div><p class="brand-kicker">IoT DRAINAGE INTELLIGENCE</p><h1>DrainGuard</h1></div>
+    </header>
+
+    <section id="portalScreen" class="portal-screen">
+      <p class="eyebrow">WELCOME TO DRAINGUARD</p>
+      <h2>Select your portal</h2>
+      <p class="screen-subtitle">Choose how you want to access the drainage monitoring platform.</p>
+      <div class="portal-grid">
+        <button type="button" class="portal-card" data-role="apartment">
+          <span class="portal-icon">⌂</span>
+          <strong>Apartment</strong>
+          <small>Apartment / community management</small>
+          <span class="portal-arrow">Continue →</span>
+        </button>
+        <button type="button" class="portal-card" data-role="municipal">
+          <span class="portal-icon">▦</span>
+          <strong>Municipal Corporation</strong>
+          <small>City operations and monitoring team</small>
+          <span class="portal-arrow">Continue →</span>
+        </button>
+      </div>
+      <p class="bottom-note">SMART DRAINAGE MONITORING • EARLY WARNING • LIVE INSIGHTS</p>
+    </section>
+
+    <section id="authScreen" class="auth-screen" hidden>
+      <button type="button" id="backToPortals" class="back-button">← Change portal</button>
+      <div class="auth-card">
+        <div class="auth-heading">
+          <span class="auth-symbol" id="authSymbol">⌂</span>
+          <div><p class="eyebrow">DRAINGUARD SECURE ACCESS</p><h2 id="roleHeading">Apartment Login</h2></div>
+        </div>
+        <div class="auth-tabs" role="tablist" aria-label="Account access">
+          <button type="button" class="auth-tab active" id="signInTab" role="tab" aria-selected="true">Sign in</button>
+          <button type="button" class="auth-tab" id="signUpTab" role="tab" aria-selected="false">Create account</button>
+        </div>
+        <form id="authForm" novalidate>
+          <div id="nameGroup" hidden>
+            <label for="fullName">Full name</label>
+            <input id="fullName" type="text" placeholder="Enter your full name" autocomplete="name">
+          </div>
+          <label for="email" id="emailLabel">Apartment email</label>
+          <input id="email" type="email" placeholder="admin@apartment.com" autocomplete="username" required>
+          <label for="password">Password</label>
+          <div class="password-field"><input id="password" type="password" placeholder="Enter your password" autocomplete="current-password" required><button type="button" id="togglePassword">Show</button></div>
+          <div id="confirmGroup" hidden>
+            <label for="confirmPassword">Confirm password</label>
+            <input id="confirmPassword" type="password" placeholder="Re-enter your password" autocomplete="new-password">
+          </div>
+          <p id="authMessage" class="auth-message" aria-live="polite"></p>
+          <button type="submit" class="submit-button" id="submitButton">Sign in to Dashboard <span>→</span></button>
+          <p class="switch-copy" id="switchCopy">Don't have an account? <button type="button" id="switchToSignUp">Create one</button></p>
+        </form>
+      </div>
+      <p class="bottom-note">DRAINGUARD • HYBRID IoT + SIMULATION PROTOTYPE</p>
+    </section>
+  </main>
+  <script src="login.js"></script>
+</body>
+</html>
