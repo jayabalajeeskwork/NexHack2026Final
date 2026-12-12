@@ -1,0 +1,529 @@
+.properties-page-workspace {
+  padding: 24px;
+  font-family: sans-serif;
+  color: #333;
+}
+
+.properties-header-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* Adjusted from flex-start to align elements beautifully */
+  margin-bottom: 24px;
+}
+
+.title-block h1 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 4px 0;
+}
+
+.description-text {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+.add-property-action-btn {
+  background-color: #2563eb; /* Changed from deep green to sleek AI Blue */
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px; /* Smoother curve design */
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.add-property-action-btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* 2 Separate Metric Blocks Grid Layout */
+.metrics-dashboard-row-grid {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.metric-card-box {
+  flex: 1;
+  background: #ffffff; /* Shifted to clean crisp white background */
+  border: 1px solid #eef0f2;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+.metric-card-box label {
+  font-size: 11px;
+  color: #64748b; /* Shifted to a clearer slate gray for visibility */
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.value-display-large {
+  font-size: 26px; /* Slightly scaled up typography weight */
+  font-weight: 700;
+  color: #0f172a;
+}
+
+/* Asset Container Main Working Panel */
+.properties-content-main-panel {
+  border: 1px solid #eef0f2;
+  border-radius: 8px;
+  background: #fff;
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+/* Table Layout for Populated Asset Data Lists */
+.properties-table-wrapper-view {
+  width: 100%;
+  overflow-x: auto;
+  align-self: flex-start; /* Ensures proper container formatting */
+}
+
+.custom-portfolio-datatable {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14px;
+}
+
+.custom-portfolio-datatable th {
+  background-color: #f8fafc;
+  color: #64748b;
+  font-weight: 600;
+  padding: 14px 16px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.custom-portfolio-datatable td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #f1f5f9;
+  color: #334155;
+  vertical-align: middle;
+}
+
+/* Empty State Canvas Styling */
+.empty-state-canvas {
+  color: #64748b;
+  font-size: 14px;
+  padding: 32px;
+}
+
+.empty-state-canvas h3 {
+  margin: 0 0 8px 0;
+  color: #1e293b;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.empty-state-icon {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.risk-highlight {
+  font-weight: 600;
+  color: #d97706; /* High contrast amber tint */
+}
+
+/* Modal Popup Core Structures */
+.modal-backdrop-blur-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(15, 23, 42, 0.4); /* Darker overlay mask */
+  backdrop-filter: blur(4px); /* Modern frosted blur styling */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content-card-box {
+  background: white;
+  width: 100%;
+  max-width: 440px;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+}
+
+.modal-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.modal-header-row h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.modal-close-dismiss-cross-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #94a3b8;
+  transition: color 0.15s ease;
+}
+
+.modal-close-dismiss-cross-btn:hover {
+  color: #334155;
+}
+
+.modal-form-body-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px; /* Added minor space cushioning to support 5 inputs cleanly */
+}
+
+.form-input-field-group input,
+.form-input-field-group select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-size: 14px;
+  color: #1e293b;
+  background-color: #ffffff;
+  transition: border-color 0.15s ease;
+}
+
+.form-input-field-group input:focus,
+.form-input-field-group select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.form-save-submit-btn-cta {
+  background-color: #2563eb; 
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.form-save-submit-btn-cta:hover {
+  background-color: #1d4ed8;
+}
+
+.form-save-submit-btn-cta:disabled {
+  background-color: #93c5fd;
+  cursor: not-allowed;
+}
+
+/* ============================================================================
+   ASSETS / PROPERTIES DARK MODE STYLES
+   ============================================================================ */
+.dark-mode .properties-page-workspace {
+  color: #f8fafc;
+}
+
+.dark-mode .title-block h1 {
+  color: #f8fafc;
+}
+
+.dark-mode .description-text {
+  color: #94a3b8;
+}
+
+.dark-mode .metric-card-box {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+.dark-mode .metric-card-box label {
+  color: #94a3b8;
+}
+
+.dark-mode .value-display-large {
+  color: #f8fafc;
+}
+
+.dark-mode .properties-content-main-panel {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+.dark-mode .custom-portfolio-datatable th {
+  background-color: #0f172a;
+  border-bottom-color: #334155;
+  color: #94a3b8;
+}
+
+.dark-mode .custom-portfolio-datatable td {
+  border-bottom-color: #334155;
+  color: #f8fafc;
+}
+
+.dark-mode .empty-state-canvas {
+  color: #94a3b8;
+}
+
+.dark-mode .empty-state-canvas h3 {
+  color: #f8fafc;
+}
+
+.dark-mode .modal-content-card-box {
+  background: #1e293b;
+  border: 1px solid #334155;
+}
+
+.dark-mode .modal-header-row h3 {
+  color: #f8fafc;
+}
+
+.dark-mode .modal-close-dismiss-cross-btn {
+  color: #94a3b8;
+}
+
+.dark-mode .form-input-field-group input,
+.dark-mode .form-input-field-group select {
+  background-color: #0f172a;
+  border-color: #334155;
+  color: #f8fafc;
+}
+
+/* Clickable Asset Rows */
+.asset-clickable-row {
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.asset-clickable-row:hover {
+  background-color: #f8fafc;
+}
+
+.dark-mode .asset-clickable-row:hover {
+  background-color: #263449;
+}
+
+/* Asset Detail View Modal (SchemesPage Modal Style) */
+.asset-view-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 16px;
+}
+
+.asset-view-modal {
+  background: #ffffff;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.dark-mode .asset-view-modal {
+  background: #1e293b;
+  color: #f8fafc;
+}
+
+.asset-view-modal-header {
+  padding: 20px 24px;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.dark-mode .asset-view-modal-header {
+  border-color: #334155;
+}
+
+.asset-view-tag {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  background: #dbeafe;
+  color: #1d4ed8;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
+.asset-view-title {
+  margin: 4px 0 0 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #800020;
+}
+
+.dark-mode .asset-view-title {
+  color: #fb7185;
+}
+
+.asset-view-subtitle {
+  margin: 4px 0 0 0;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.dark-mode .asset-view-subtitle {
+  color: #94a3b8;
+}
+
+.asset-view-close-x {
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  color: #64748b;
+  line-height: 1;
+}
+
+.asset-view-modal-body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.asset-view-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.asset-view-section h4 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: #800020;
+}
+
+.dark-mode .asset-view-section h4 {
+  color: #f43f5e;
+}
+
+.asset-view-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.asset-view-stat {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dark-mode .asset-view-stat {
+  background: #0f172a;
+  border-color: #334155;
+}
+
+.asset-view-stat span {
+  font-size: 12px;
+  color: #64748b;
+  font-weight: 600;
+}
+
+.asset-view-stat strong {
+  font-size: 18px;
+  color: #0f172a;
+}
+
+.dark-mode .asset-view-stat strong {
+  color: #f8fafc;
+}
+
+.asset-view-section ul {
+  margin: 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+  color: #334155;
+}
+
+.dark-mode .asset-view-section ul {
+  color: #cbd5e1;
+}
+
+.asset-view-modal-footer {
+  padding: 16px 24px;
+  border-top: 1px solid #e2e8f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dark-mode .asset-view-modal-footer {
+  border-color: #334155;
+}
+
+.asset-view-btn-edit {
+  background: #800020;
+  color: #ffffff;
+  border: none;
+  padding: 9px 18px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.asset-view-btn-edit:hover {
+  background: #990026;
+}
+
+.asset-view-btn-close {
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  color: #0f172a;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.dark-mode .asset-view-btn-close {
+  background: #334155;
+  border-color: #475569;
+  color: #f8fafc;
+}
+
